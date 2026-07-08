@@ -1,0 +1,431 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AbigailScytheProjectile" preserve="all" />
+    <type fullname="AbigailScytheWeaponData" preserve="all" />
+    <type fullname="AbilityHasteUpgradeData" preserve="all" />
+    <type fullname="AdrianaCocktailPartyProjectile" preserve="all" />
+    <type fullname="AdrianaCocktailPartyWeaponData" preserve="all" />
+    <type fullname="AidenThunderboltProjectile" preserve="all" />
+    <type fullname="AidenThunderboltWeaponData" preserve="all" />
+    <type fullname="AirborneDebuff" preserve="all" />
+    <type fullname="AlexDoubleAgentProjectile" preserve="all" />
+    <type fullname="AlexDoubleAgentWeaponData" preserve="all" />
+    <type fullname="ArcadeDropProjectile" preserve="all" />
+    <type fullname="ArcadeDropWeaponData" preserve="all" />
+    <type fullname="ArcBladeProjectile" preserve="all" />
+    <type fullname="ArcBladeSkillSetting" preserve="all" />
+    <type fullname="AreaUpgradeData" preserve="all" />
+    <type fullname="ArrowPanelUI" preserve="all" />
+    <type fullname="ArtifactData" preserve="all" />
+    <type fullname="AskHighscorePopupUI" preserve="all" />
+    <type fullname="AttackSpeedUpgradeData" preserve="all" />
+    <type fullname="AudioTable" preserve="all" />
+    <type fullname="AutoSizeText" preserve="all" />
+    <type fullname="Background" preserve="all" />
+    <type fullname="BasicGunProjectile" preserve="all" />
+    <type fullname="BasicGunWeaponData" preserve="all" />
+    <type fullname="BlastEnergyFieldMeleeProjectile" preserve="all" />
+    <type fullname="BlastEnergyFieldProjectile" preserve="all" />
+    <type fullname="BlastEnergyFieldWeaponData" preserve="all" />
+    <type fullname="BossArrowUI" preserve="all" />
+    <type fullname="BossMonster" preserve="all" />
+    <type fullname="BossSideLogUI" preserve="all" />
+    <type fullname="BossUI" preserve="all" />
+    <type fullname="BouncyBallMayhemWeaponData" preserve="all" />
+    <type fullname="ButtonSoundComponent" preserve="all" />
+    <type fullname="CameraBehaviour" preserve="all" />
+    <type fullname="CharacterUI" preserve="all" />
+    <type fullname="ChargeKnockbackProjectile" preserve="all" />
+    <type fullname="ChargeKnockbackSkillSetting" preserve="all" />
+    <type fullname="ChargeTeleportSkillSetting" preserve="all" />
+    <type fullname="CocktailHellOilProjectile" preserve="all" />
+    <type fullname="CocktailHellProjectile" preserve="all" />
+    <type fullname="CocktailHellWeaponData" preserve="all" />
+    <type fullname="ConfirmDeleteDataPopupUI" preserve="all" />
+    <type fullname="CreditItem" preserve="all" />
+    <type fullname="CreditTextUI" preserve="all" />
+    <type fullname="CreditUpgradeData" preserve="all" />
+    <type fullname="CriticalChanceUpgradeData" preserve="all" />
+    <type fullname="CriticalDamageUpgradeData" preserve="all" />
+    <type fullname="DamageFontCanvas" preserve="all" />
+    <type fullname="DamageFontUI" preserve="all" />
+    <type fullname="DamageMultiplierUpgradeData" preserve="all" />
+    <type fullname="DebiWhirlDanceProjectile" preserve="all" />
+    <type fullname="DebiWhirlDanceWeaponData" preserve="all" />
+    <type fullname="DefenseUpgradeData" preserve="all" />
+    <type fullname="DimensionStrikeProjectile" preserve="all" />
+    <type fullname="DimensionStrikeWeaponData" preserve="all" />
+    <type fullname="DroneAttackSkillSetting" preserve="all" />
+    <type fullname="DroneBulletProjectile" preserve="all" />
+    <type fullname="DrowsyDebuff" preserve="all" />
+    <type fullname="DurationUpgradeData" preserve="all" />
+    <type fullname="EchionBladeProjectile" preserve="all" />
+    <type fullname="EchionBladeWeaponData" preserve="all" />
+    <type fullname="ElectrostaticSurgeProjectile" preserve="all" />
+    <type fullname="ElectrostaticSurgeWeaponData" preserve="all" />
+    <type fullname="EMPBarrageProjectile" preserve="all" />
+    <type fullname="EMPBarrageWeaponData" preserve="all" />
+    <type fullname="EndgameProtocolBuff" preserve="all" />
+    <type fullname="EndgameSideLogUI" preserve="all" />
+    <type fullname="EnterNicknamePopupUI" preserve="all" />
+    <type fullname="EquipButtonUI" preserve="all" />
+    <type fullname="ExpBonusUpgradeData" preserve="all" />
+    <type fullname="ExpItem" preserve="all" />
+    <type fullname="ExtraLifeBuff" preserve="all" />
+    <type fullname="ExtraLifeUpgradeData" preserve="all" />
+    <type fullname="FadeScreenCanvas" preserve="all" />
+    <type fullname="FiveOmensWeaponData" preserve="all" />
+    <type fullname="FreeAtLastProjectile" preserve="all" />
+    <type fullname="FreeAtLastWeaponData" preserve="all" />
+    <type fullname="GameScene" preserve="all" />
+    <type fullname="HealItem" preserve="all" />
+    <type fullname="HealthBarUI" preserve="all" />
+    <type fullname="HealthRegenUpgradeData" preserve="all" />
+    <type fullname="HealthUpgradeData" preserve="all" />
+    <type fullname="HighNoonWeaponData" preserve="all" />
+    <type fullname="HowToPlayPopupUI" preserve="all" />
+    <type fullname="HyejinCharmProjectile" preserve="all" />
+    <type fullname="HyejinCharmWeaponData" preserve="all" />
+    <type fullname="InGameSetting" preserve="all" />
+    <type fullname="InGameSettingPopupUI" preserve="all" />
+    <type fullname="InGameUI" preserve="all" />
+    <type fullname="InventoryBarItemUI" preserve="all" />
+    <type fullname="InventoryBarUI" preserve="all" />
+    <type fullname="InventoryItemUI" preserve="all" />
+    <type fullname="InventoryListUI" preserve="all" />
+    <type fullname="InventoryUI" preserve="all" />
+    <type fullname="InvincibilityBuff" preserve="all" />
+    <type fullname="IremBouncingBallProjectile" preserve="all" />
+    <type fullname="IremBouncingBallWeaponData" preserve="all" />
+    <type fullname="ItemData" preserve="all" />
+    <type fullname="ItemDropTable" preserve="all" />
+    <type fullname="ItemTable" preserve="all" />
+    <type fullname="Joystick" preserve="all" />
+    <type fullname="JoystickKnob" preserve="all" />
+    <type fullname="JoystickPanel" preserve="all" />
+    <type fullname="KonamiCommandAction" preserve="all" />
+    <type fullname="LanguageButtonUI" preserve="all" />
+    <type fullname="LaserCannonProjectile" preserve="all" />
+    <type fullname="LaserCannonSkillSetting" preserve="all" />
+    <type fullname="LauraWhipProjectile" preserve="all" />
+    <type fullname="LauraWhipWeaponData" preserve="all" />
+    <type fullname="LevelGaugeUI" preserve="all" />
+    <type fullname="LevelUpUI" preserve="all" />
+    <type fullname="LevelUpUpgradeItemUI" preserve="all" />
+    <type fullname="LoadingIconUI" preserve="all" />
+    <type fullname="LocalizationTable" preserve="all" />
+    <type fullname="LocalizeComponent" preserve="all" />
+    <type fullname="MagnetItem" preserve="all" />
+    <type fullname="MagnetRadiusUpgradeData" preserve="all" />
+    <type fullname="MarleneCrescentDanceMeleeProjectile" preserve="all" />
+    <type fullname="MarleneCrescentDanceProjectile" preserve="all" />
+    <type fullname="MarleneCrescentDanceWeaponData" preserve="all" />
+    <type fullname="MessagePopup" preserve="all" />
+    <type fullname="MonsterActor" preserve="all" />
+    <type fullname="MonsterSpawner" preserve="all" />
+    <type fullname="MovementAction" preserve="all" />
+    <type fullname="MoveSpeedBuff" preserve="all" />
+    <type fullname="MoveSpeedUpgradeData" preserve="all" />
+    <type fullname="NerveGasProjectile" preserve="all" />
+    <type fullname="NerveGasSkillSetting" preserve="all" />
+    <type fullname="NiahActor" preserve="all" />
+    <type fullname="NiahCharacter" preserve="all" />
+    <type fullname="NiahGameWorldProjectile" preserve="all" />
+    <type fullname="NiahGameWorldWeaponData" preserve="all" />
+    <type fullname="NicknameInputUI" preserve="all" />
+    <type fullname="NormalMonster" preserve="all" />
+    <type fullname="OmniUpgradeData" preserve="all" />
+    <type fullname="PasscodeInputUI" preserve="all" />
+    <type fullname="PauseUI" preserve="all" />
+    <type fullname="PoisonDebuff" preserve="all" />
+    <type fullname="PoisonTrailBuff" preserve="all" />
+    <type fullname="PoisonTrailProjectile" preserve="all" />
+    <type fullname="PoisonTrailSkillSetting" preserve="all" />
+    <type fullname="PopupManager" preserve="all" />
+    <type fullname="PopupOpenButton" preserve="all" />
+    <type fullname="PopupWindow" preserve="all" />
+    <type fullname="PreloadScene" preserve="all" />
+    <type fullname="ProjectileCountUpgradeData" preserve="all" />
+    <type fullname="PrototypeMissileProjectile" preserve="all" />
+    <type fullname="PrototypeMissileSkillSetting" preserve="all" />
+    <type fullname="PurchaseButtonUI" preserve="all" />
+    <type fullname="QuarantineMeleeProjectile" preserve="all" />
+    <type fullname="QuarantineSkillSetting" preserve="all" />
+    <type fullname="RankBoard" preserve="all" />
+    <type fullname="RankBoardSettings" preserve="all" />
+    <type fullname="RankItem" preserve="all" />
+    <type fullname="RerollUpgradeData" preserve="all" />
+    <type fullname="ResultScene" preserve="all" />
+    <type fullname="ResultUI" preserve="all" />
+    <type fullname="RotaryGunProjectile" preserve="all" />
+    <type fullname="RotaryGunSkillSetting" preserve="all" />
+    <type fullname="SandDustMeleeProjectile" preserve="all" />
+    <type fullname="SandDustProjectile" preserve="all" />
+    <type fullname="SandDustWeaponData" preserve="all" />
+    <type fullname="SceneManager" preserve="all" />
+    <type fullname="ScoreTextUI" preserve="all" />
+    <type fullname="ScrollingImageUI" preserve="all" />
+    <type fullname="SettingPopupUI" preserve="all" />
+    <type fullname="SisellaWilsonProjectile" preserve="all" />
+    <type fullname="SisellaWilsonWeaponData" preserve="all" />
+    <type fullname="SkinItemUI" preserve="all" />
+    <type fullname="SkinPopupUI" preserve="all" />
+    <type fullname="SkinTable" preserve="all" />
+    <type fullname="SkinViewUI" preserve="all" />
+    <type fullname="SlowDebuff" preserve="all" />
+    <type fullname="StunDebuff" preserve="all" />
+    <type fullname="SummonDroneProjectile" preserve="all" />
+    <type fullname="SummonDroneSkillSetting" preserve="all" />
+    <type fullname="SyncPointProjectile" preserve="all" />
+    <type fullname="SyncPointWeaponData" preserve="all" />
+    <type fullname="TheodoreEnergyCannonProjectile" preserve="all" />
+    <type fullname="TheodoreEnergyCannonWeaponData" preserve="all" />
+    <type fullname="ThornLilacWeaponData" preserve="all" />
+    <type fullname="TimeLimitUI" preserve="all" />
+    <type fullname="TimerUI" preserve="all" />
+    <type fullname="TitleScene" preserve="all" />
+    <type fullname="TitleStickerSpawner" preserve="all" />
+    <type fullname="TitleStickerUI" preserve="all" />
+    <type fullname="TitleUI" preserve="all" />
+    <type fullname="TreasureArrowUI" preserve="all" />
+    <type fullname="TreasureDescriptionUI" preserve="all" />
+    <type fullname="TreasureGainUI" preserve="all" />
+    <type fullname="TreasureItem" preserve="all" />
+    <type fullname="TreasureItemUI" preserve="all" />
+    <type fullname="TripletCodeProjectile" preserve="all" />
+    <type fullname="TripletCodeSkillSetting" preserve="all" />
+    <type fullname="TripletCodeWarningProjectile" preserve="all" />
+    <type fullname="TwinsRushProjectile" preserve="all" />
+    <type fullname="TwinsRushWeaponData" preserve="all" />
+    <type fullname="UltimateBarUI" preserve="all" />
+    <type fullname="UltimateCountUI" preserve="all" />
+    <type fullname="UltimateGaugeUI" preserve="all" />
+    <type fullname="UltimateUI" preserve="all" />
+    <type fullname="UpgradeGaugeUI" preserve="all" />
+    <type fullname="UpgradeItemViewUI" preserve="all" />
+    <type fullname="UpgradeListViewItemUI" preserve="all" />
+    <type fullname="UpgradeNiahPanelUI" preserve="all" />
+    <type fullname="UpgradeScene" preserve="all" />
+    <type fullname="UpgradeTable" preserve="all" />
+    <type fullname="UpgradeUI" preserve="all" />
+    <type fullname="UserSettingPopup" preserve="all" />
+    <type fullname="VanyaGuidingLightProjectile" preserve="all" />
+    <type fullname="VanyaGuidingLightWeaponData" preserve="all" />
+    <type fullname="VFOverflowBlackMambaProjectile" preserve="all" />
+    <type fullname="VFOverflowBlackMambaWeaponData" preserve="all" />
+    <type fullname="VFOverflowDeathAdderProjectile" preserve="all" />
+    <type fullname="VFOverflowDeathAdderWeaponData" preserve="all" />
+    <type fullname="VFOverflowSidewinderProjectile" preserve="all" />
+    <type fullname="VFOverflowSidewinderWeaponData" preserve="all" />
+    <type fullname="VFPulseProjectile" preserve="all" />
+    <type fullname="VFPulseSkillSetting" preserve="all" />
+    <type fullname="VolumeSettingUI" preserve="all" />
+    <type fullname="WeaponTable" preserve="all" />
+    <type fullname="WebLinkButton" preserve="all" />
+    <type fullname="AbilityHasteStat" preserve="nothing" serialized="true" />
+    <type fullname="AdditiveFloatStatModifier" preserve="nothing" serialized="true" />
+    <type fullname="AnimatorParameterSelector" preserve="nothing" serialized="true" />
+    <type fullname="AnimatorStateSelector" preserve="nothing" serialized="true" />
+    <type fullname="AreaStat" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactBonusAbilityHasteUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactBonusAreaUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactBonusAttackSpeedUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactBonusDamagePercentageUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactBonusDurationUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactCreditBonusUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactCriticalUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactDefenseUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactExpBonusUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactHealthRegenUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactMagnetRadiusUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactMaxHealthUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactMoveSpeedUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactProjectileCountUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="ArtifactUpgradeDataList" preserve="nothing" serialized="true" />
+    <type fullname="AttackSpeedStat" preserve="nothing" serialized="true" />
+    <type fullname="BossMonsterBindings" preserve="nothing" serialized="true" />
+    <type fullname="BossSetting" preserve="nothing" serialized="true" />
+    <type fullname="CharacterLevelSetting" preserve="nothing" serialized="true" />
+    <type fullname="CharacterSetting" preserve="nothing" serialized="true" />
+    <type fullname="CreditStat" preserve="nothing" serialized="true" />
+    <type fullname="CriticalChanceStat" preserve="nothing" serialized="true" />
+    <type fullname="CriticalDamageStat" preserve="nothing" serialized="true" />
+    <type fullname="DamageMultiplierStat" preserve="nothing" serialized="true" />
+    <type fullname="DefaultLevelUpUpgradeSetting" preserve="nothing" serialized="true" />
+    <type fullname="DefenseStat" preserve="nothing" serialized="true" />
+    <type fullname="DurationStat" preserve="nothing" serialized="true" />
+    <type fullname="EnemySetting" preserve="nothing" serialized="true" />
+    <type fullname="EnemySpawnSetting" preserve="nothing" serialized="true" />
+    <type fullname="EnemyWeightSetting" preserve="nothing" serialized="true" />
+    <type fullname="EvolutionRecipeData" preserve="nothing" serialized="true" />
+    <type fullname="EvolutionRequirementData" preserve="nothing" serialized="true" />
+    <type fullname="ExpBonusStat" preserve="nothing" serialized="true" />
+    <type fullname="ExpItem/ExpSpriteData" preserve="nothing" serialized="true" />
+    <type fullname="ExtraLifeStat" preserve="nothing" serialized="true" />
+    <type fullname="HealthRegenStat" preserve="nothing" serialized="true" />
+    <type fullname="HealthStat" preserve="nothing" serialized="true" />
+    <type fullname="HowToPlayPopupUI/TutorialInfo" preserve="nothing" serialized="true" />
+    <type fullname="InventoryItemRarityType" preserve="nothing" serialized="true" />
+    <type fullname="IremBouncingBallProjectile/ProjectileSoundGroup" preserve="nothing" serialized="true" />
+    <type fullname="ItemRarityColorData" preserve="nothing" serialized="true" />
+    <type fullname="ItemWeightSetting" preserve="nothing" serialized="true" />
+    <type fullname="LevelSetting" preserve="nothing" serialized="true" />
+    <type fullname="LevelUpUpgradeItemSetting" preserve="nothing" serialized="true" />
+    <type fullname="MagnetRadiusStat" preserve="nothing" serialized="true" />
+    <type fullname="MeleeProjectile`1/MeleeProjectileSoundGroup" preserve="nothing" serialized="true" />
+    <type fullname="MoveSpeedStat" preserve="nothing" serialized="true" />
+    <type fullname="MultiplicativeFloatStatModifier" preserve="nothing" serialized="true" />
+    <type fullname="NiahCharacterBindings" preserve="nothing" serialized="true" />
+    <type fullname="NoWeaponUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="NormalMonsterBindings" preserve="nothing" serialized="true" />
+    <type fullname="OmniStat" preserve="nothing" serialized="true" />
+    <type fullname="ProjectileCountStat" preserve="nothing" serialized="true" />
+    <type fullname="Range`1" preserve="nothing" serialized="true" />
+    <type fullname="RerollStat" preserve="nothing" serialized="true" />
+    <type fullname="SkinRarityInfo" preserve="nothing" serialized="true" />
+    <type fullname="SkinRarityType" preserve="nothing" serialized="true" />
+    <type fullname="SkinSetting" preserve="nothing" serialized="true" />
+    <type fullname="TreasureData" preserve="nothing" serialized="true" />
+    <type fullname="UltimateSetting" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceAudioClip" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceItemPrefab" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceProjectilePrefab" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceUnitPrefab" preserve="nothing" serialized="true" />
+    <type fullname="UpgradeStat`1" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.AbigailScythe.AbigailScytheWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.DebiWhirlDance.DebiWhirlDanceWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.EMPBarrage.EMPBarrageWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.LauraWhip.LauraWhipWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.MarleneCrescentDance.MarleneCrescentDanceWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.TheodoreEnergyCannon.TheodoreEnergyCannonWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.TwinsRush.TwinsRushWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.VFOverflowBlackMamba.VFOverflowBlackMambaWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.VFOverflowDeathAdder.VFOverflowDeathAdderWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="Weapon.StateMachine.VFOverflowSidewinder.VFOverflowSidewinderWeaponState" preserve="nothing" serialized="true" />
+    <type fullname="WeaponAbilityHasteUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponAreaUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponAttackSpeedUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponCriticalChanceUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponCriticalDamageUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponDamageUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponDurationUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponKnockbackSpeedUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponProjectileCountUpgradeData" preserve="nothing" serialized="true" />
+    <type fullname="WeaponUpgradeDataList" preserve="nothing" serialized="true" />
+    <type fullname="AudioAssetSetting" preserve="nothing" serialized="true" />
+    <type fullname="BackgroundOption" preserve="nothing" serialized="true" />
+    <type fullname="GameSceneBindings" preserve="nothing" serialized="true" />
+    <type fullname="ItemRaritySpriteData" preserve="nothing" serialized="true" />
+    <type fullname="RankItem/RankItemOption" preserve="nothing" serialized="true" />
+    <type fullname="PreloadScene/IntroTextInfo" preserve="nothing" serialized="true" />
+    <type fullname="AudioLocalizationKeyValue" preserve="nothing" serialized="true" />
+    <type fullname="LocalizationData" preserve="nothing" serialized="true" />
+    <type fullname="StringLocalizationKeyValue" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="DG.Tweening.DOTweenAnimation" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceGameObject" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.TMP_InputField" preserve="all" />
+    <type fullname="TMPro.TMP_InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TextSelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TouchScreenKeyboardEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.Physics2DModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.CircleCollider2D" preserve="all" />
+    <type fullname="UnityEngine.PhysicsMaterial2D" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody2D" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.StandaloneInputModule" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>

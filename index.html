@@ -11,13 +11,35 @@
         <meta property="og:image" content="https://er-minigame.runelightentertainment.com/NIAH-SURVIVORS/img/og_image.jpg">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
-        <meta property="og:title" content="TIA CRUSH">
+        <meta property="og:title" content="NIAH SURVIVORS">
         <meta property="og:description" content="이터널 리턴 팬 게임 NIAH SURVIVORS - rOn">
         <meta property="og:locale" content="ko_KR">
         <meta property="og:url" content="https://er-minigame.runelightentertainment.com/NIAH-SURVIVORS/">
         <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
     <link rel="icon" href="favicon.ico"><link href="css/main.css" rel="stylesheet"></head>
     <body style="text-align: center; padding: 0; border: 0; margin: 0;">
+        <canvas id="unity-canvas" width=1920 height=1080 style="width: 100%; height: 100%; background: #231F20"></canvas>
         <div id="background-image"></div>
+        <div id="unity-loading-bar">
+                <div id="unity-logo"></div>
+                <div id="unity-progress-bar-empty">
+                        <div id="unity-progress-bar-full"></div>
+                </div>
+        </div>
+        <script defer src="main.js"></script>
+        <script src="Build/Builds.loader.js"></script>
+        <script>
+          var unityConfig = {
+            dataUrl: "Build/Builds.data.unityweb",
+            frameworkUrl: "Build/Builds.framework.js.unityweb",
+            codeUrl: "Build/Builds.wasm.unityweb",
+            streamingAssetsUrl: "StreamingAssets",
+            companyName: "RunelightEntertainment",
+            productName: "NIAH SURVIVORS",
+            productVersion: "1.0",
+            matchWebGLToCanvasSize: false,
+            devicePixelRatio: 1, // Uncomment this to override low DPI rendering on high DPI displays.
+          };
+        </script>
       </body>
 </html>
