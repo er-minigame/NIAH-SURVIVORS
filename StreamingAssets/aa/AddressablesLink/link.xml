@@ -77,7 +77,6 @@
     <type fullname="FiveOmensWeaponData" preserve="all" />
     <type fullname="FreeAtLastProjectile" preserve="all" />
     <type fullname="FreeAtLastWeaponData" preserve="all" />
-    <type fullname="FullScreenButton" preserve="all" />
     <type fullname="GameScene" preserve="all" />
     <type fullname="HealItem" preserve="all" />
     <type fullname="HealthBarUI" preserve="all" />
