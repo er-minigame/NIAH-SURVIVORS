@@ -77,6 +77,7 @@
     <type fullname="FiveOmensWeaponData" preserve="all" />
     <type fullname="FreeAtLastProjectile" preserve="all" />
     <type fullname="FreeAtLastWeaponData" preserve="all" />
+    <type fullname="FullScreenButton" preserve="all" />
     <type fullname="GameScene" preserve="all" />
     <type fullname="HealItem" preserve="all" />
     <type fullname="HealthBarUI" preserve="all" />
@@ -201,6 +202,7 @@
     <type fullname="UltimateCountUI" preserve="all" />
     <type fullname="UltimateGaugeUI" preserve="all" />
     <type fullname="UltimateUI" preserve="all" />
+    <type fullname="UpgradeButtonUI" preserve="all" />
     <type fullname="UpgradeGaugeUI" preserve="all" />
     <type fullname="UpgradeItemViewUI" preserve="all" />
     <type fullname="UpgradeListViewItemUI" preserve="all" />
